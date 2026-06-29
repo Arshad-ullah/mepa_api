@@ -9,7 +9,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables (sensitive data)
-.env
 
 # OS files
 .DS_Store
@@ -20,3 +19,4 @@ build/
 
 # Optional: coverage reports
 coverage/
+config.bat
